@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Library Management System</title>
+    <link rel="stylesheet" href="library.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kavoon&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="title-container">
+        <div class="logo">
+            <span class="iconify" data-icon="subway:book"></span>
+            <p>Books World</p>
+        </div>
+
+        <nav class="nav-bar">
+            <a href="">Home</a>
+            <a href="">Books</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+        <header class="dashboard-header">
+            <div>
+                <h1>Welcome back, Abinaya!</h1>
+                <p>Here's a quick overview of your library account.</p>
+            </div>
+            <a href="logout.html" class="logout-btn">Log out</a>
+        </header>
+
+        <div class="stats-container">
+            <div class="stat-card">
+                <span>Books Borrowed</span>
+                <strong>5</strong>
+            </div>
+            <div class="stat-card">
+                <span>Due Books</span>
+                <strong>2</strong>
+            </div>
+            <div class="stat-card">
+                <span>Fines</span>
+                <strong>$0.00</strong>
+            </div>
+        </div>
+
+        <section class="quick-links">
+            <h2>Quick Links</h2>
+            
+            <div class="link-card">
+                <div class="link-content">
+                    <h3>Search Books</h3>
+                    <p>Explore our extensive collection of books and resources.</p>
+                    <a href="search_books.html" class="go-btn">Go</a>
+                </div>
+                <img src="book_images/link1.jpg" alt="link-image" class="link-image">
+            </div>
+
+            <div class="link-card">
+                <div class="link-content">
+                    <h3>My Books</h3>
+                    <p>View and manage your borrowed books and reservations.</p>
+                    <a href="mybooks.html" class="go-btn">Go</a>
+                </div>
+                <img src="book_images/link2.jpg" alt="link-image" class="link-image">
+            </div>
+
+            <div class="link-card">
+                <div class="link-content">
+                    <h3>History</h3>
+                    <p>Review your past borrowing activity and reading history.</p>
+                    <a href="" class="go-btn">Go</a>
+                </div>
+                <img src="book_images/link3.jpg" alt="link-image" class="link-image">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="logo">
+                    <span class="iconify" data-icon="subway:book"></span>
+                    <p>Books World</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Books</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <ul class="footer-links secondary-links">
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Address</h4>
+                <p>45, west street, corner</p>
+                <p>3rd floor, chennai-60001</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Email</h4>
+                <p class="email">paygen1234@gmail.com</p>
+                <div class="social-section">
+                    <h4>Social</h4>
+                    <div class="social-icons">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Academica Library. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
